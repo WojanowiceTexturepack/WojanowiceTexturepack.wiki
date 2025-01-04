@@ -1,5 +1,7 @@
 LISTA TEXTUR:
 
+![](https://raw.githubusercontent.com/WojanowiceTexturepack/WojanowiceTexturepack/refs/heads/main/itemy.png)
+
 * Biały Barwnik = Brelok DEYV
 * Jasnoszary Barwnik = Koszulka Paliona
 * Szary Barwnik = Brelok Noobek123
