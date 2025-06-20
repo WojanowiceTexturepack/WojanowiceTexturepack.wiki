@@ -31,3 +31,4 @@
 * Pióro = DŁUGOPIS WojanTeam
 * Proch = Piórnik WojanTeam
 * Butelka miodu = Bidon WojanTeam
+* Podejrzana Potrawka = Wojanek
